@@ -1,0 +1,25 @@
+body {
+  background: blueviolet;
+  font-family: "Courier New", Courier, monospace;
+  color: aliceblue;
+  padding: 20px;
+}
+.card {
+  background: white;
+  max-width: 400px;
+  margin: 40px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+h1 h2 {
+  font-size: 18px;
+  color: aqua;
+}
+.big {
+  font-size: 70px;
+}
+.form {
+  font-style: italic;
+  color: #777;
+}
